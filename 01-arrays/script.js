@@ -15,12 +15,12 @@ const fourthTeacher = teachers[3];
 teachers[4] = "Patrick"
 
 // 3. Rimuovi l'ultimo insegnante dall'array e salvalo nella variabile lastTeacher qui sotto
-const lastTeacher = teachers[6];
-teachers.pop();
+const lastTeacher = teachers.pop();
+;
 
 // 4. Rimuovi il primo insegnante dall'array e salvalo nella variabile firstTeacher qui sotto
-const firstTeacher = teachers[0];
-teachers.shift()
+const firstTeacher = teachers.shift();
+
 
 // 5. Aggiungi un insegnante di nome 'Vanessa' alla fine dell'array teachers
 teachers.push("Vanessa")
@@ -32,6 +32,6 @@ teachers.unshift("Sarah")
 const lewisIndex = teachers.indexOf("Lewis");
 // 8. Verifica se l'array teachers è vuoto
 // e salva il risultato nella variabile isTeachersEmpty
-const isTeachersEmpty = teachers.length;
+const isTeachersEmpty = teachers.length < 1;
 
 console.log(teachers);
